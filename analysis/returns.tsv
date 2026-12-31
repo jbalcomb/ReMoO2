@@ -1,0 +1,223 @@
+address	name	type	call_sites	agree	conflict	verdict
+00022f5c	Get_Antaran_Victim	short	1	1	0	apply
+00023b64	Colony_Research_Points	short	4	3	1	apply; caller reads EAX
+00027f9f	Safe_To_Fire_Sphere_Weapon	char	2	1	0	apply
+0002b9e3	Get_Effective_Weapon_Damage	short	2	0	2	apply; caller reads EAX
+00036b64	Total_Internal_Space	short	5	4	1	apply; caller reads EAX
+00036be2	Max_Total_Internal_Space	short	3	3	0	apply
+00039406	Get_Beam_Range_To_Hit_Bonus	short	1	1	0	apply
+0003a142	Does_Combat_Planet_Have_Defenses	short	14	13	1	apply; caller reads EAX
+0003afe5	Special_Is_On	char	3	3	0	apply
+0003bb3d	Missile_Owner	short	10	10	0	apply
+0003bccd	Did_Missile_Hit	char	1	1	0	apply
+0003ce4f	Missile_On_Combat_Screen	char	2	2	0	apply
+0003d259	On_Combat_Screen	char	11	11	0	apply
+0003e563	Ship_Is_In_Stasis	char	27	27	0	apply
+0003e57c	Ship_In_Black_Hole	char	5	5	0	apply
+0003f5f1	Get_Facing	short	10	2	5	apply; caller reads EAX
+0004584c	Weapon_Is_On	char	4	4	0	apply
+0004586c	Weapon_Is_Off	char	0	0	0	apply
+000478a3	Colony_Has_Defenses	char	1	1	0	apply
+00048f49	Ship_Can_Deploy_At	char	2	2	0	apply
+00050fdf	Find_Worst_Modifier	short	4	3	1	apply; caller reads EAX
+00053e96	Get_Player_Diplomacy_Personality	short	10	10	0	apply
+00057651	Strat_Missile_Weapon_Count	short	1	0	1	apply; caller reads EAX
+0005765d	Strat_Special_Weapon_Count	short	1	0	1	apply; caller reads EAX
+00057669	Strat_Bomb_Weapon_Count	short	0	0	0	apply
+0005f871	Get_Best_Ship_Shield_Value	short	7	2	5	apply; caller reads EAX
+000633d5	Enemy_Has_Colony_At_Star	char	0	0	0	apply
+00063e9e	Antaran_Total_Resources	short	0	0	0	apply
+000654dd	Application_Type	short	3	3	0	apply
+000666f5	Have_Tractor_Beam_Weapon	char	1	1	0	apply
+0006825f	Should_Add_Mod	char	3	3	0	apply
+00069529	Weapon_Index	short	4	4	0	apply
+0006b82a	Current_Design_Min_Combat_Speed	char	0	0	0	apply
+0006b84a	Current_Design_Max_Combat_Speed	char	0	0	0	apply
+0006b8d2	Current_Design_Shield	char	1	0	0	apply
+0006b8db	Current_Design_Shield_Cost	short	0	0	0	apply
+0006b8e5	Current_Design_Shield_Space	short	0	0	0	apply
+0006d167	Number_Of_Special_Systems	char	0	0	0	apply
+0006d191	Number_Of_Weapons_Loaded	char	0	0	0	apply
+0006edae	Weapon_Needs_Racks	short	11	11	0	apply
+0006efeb	Weapon_Type	short	13	8	4	apply; caller reads EAX
+000712d8	Fleet_Box_Width	short	0	0	0	apply
+000714a1	Planet_Is_Colonizable	char	1	1	0	apply
+0007252f	Icon_Selection_Status	char	1	1	0	apply
+00077ba5	Button_Ship_Node_Ptr	short	0	0	0	apply
+00077c59	Design_Armor	char	0	0	0	apply
+00077c78	Design_Computer	char	0	0	0	apply
+00077c97	Design_Cost	char	0	0	0	apply
+00077cb6	Design_Drive	char	0	0	0	apply
+00077cd5	Design_Picture_Num	char	1	1	0	apply
+00077cf4	Design_Shield	char	0	0	0	apply
+00077d13	Current_Design_Size	char	1	1	0	apply
+00077d69	Design_Weapon	short	1	0	1	apply; caller reads EAX
+00077d8e	Design_Weapon_Ammo	char	1	1	0	apply
+00077db2	Design_Weapon_Count	char	1	1	0	apply
+00077dd6	Design_Weapon_Firing_Arc	char	1	1	0	apply
+00077dfa	Design_Weapon_Specials	short	1	0	1	apply; caller reads EAX
+00077f5d	Fleet_Movement_Icon_Selected	char	2	2	0	apply
+00077fde	Fleet_Movement_Owner	short	0	0	0	apply
+00077fe9	Ship_Stack_Owner	short	29	17	9	apply; caller reads EAX
+00077ff5	Ship_Owner	short	49	33	12	apply; caller reads EAX
+00078013	Fleet_Movement_Ship_Id	short	9	6	2	apply; caller reads EAX
+000780d3	Get_Stack_Start_From_Saved_Ship_Array	char	5	5	0	apply
+00078182	Is_Combat_Ship	char	5	5	0	apply
+0007826a	N_Colonies_At_Star	char	1	1	0	apply
+000782ed	N_Star_Relocations	char	1	1	0	apply
+0007836a	Node_Ptr_From_Ship_Stack	short	15	14	1	apply; caller reads EAX
+000783ed	Planet_Orbit	short	1	1	0	apply
+00078457	Player_Has_Tech	char	6	6	0	apply
+000784f0	Relocation	short	3	2	1	apply; caller reads EAX
+00078889	Ship_Icon_Ship_Id	short	3	1	2	apply; caller reads EAX
+000788a2	System_Ship_Scanned_To_Ship_Id	short	1	1	0	apply
+000788ae	Ship_Icon_Star_Id	short	2	0	1	apply; caller reads EAX
+000788d7	Ship_Icon_X	short	0	0	0	apply
+00078902	Ship_Icon_Y	short	0	0	0	apply
+00078b93	Ship_Stack_Star_Id	short	5	1	3	apply; caller reads EAX
+00078bb2	Ship_Stack_X	short	3	0	3	apply; caller reads EAX
+00078bcf	Ship_Stack_Y	short	3	1	2	apply; caller reads EAX
+00078c7f	Stack_Ship_Orbiting_Planet	short	0	0	0	apply
+00078c94	Star_Has_Relocation	char	3	3	0	apply
+00078cdb	System_Planet_Scanned_To_Planet_Id	short	3	2	1	apply; caller reads EAX
+00078d7a	Owner_Of_First_Ship_In_Fleet_Box	short	0	0	0	apply
+00078fb8	Contact_With_Player	char	1	1	0	apply
+00079001	Empty_System	char	3	3	0	apply
+00079037	Enemy_Has_Colony_At_Star	char	0	0	0	apply
+000792a9	Habitable_Spectral_Class	short	5	5	0	apply
+0007987a	Is_Colony_Star	char	2	2	0	apply
+000798c4	Is_Home_Star	char	4	4	0	apply
+00079ae8	N_Food_Planets_In_System	char	1	1	0	apply
+00079b2d	N_Planets_In_System	char	4	4	0	apply
+00079bae	N_Satellites	char	2	2	0	apply
+00079c1d	Planet_Has_Outpost	char	1	1	0	apply
+00079c54	Planet_Index	short	29	29	0	apply
+00079c6b	Planet_Number	char	2	0	0	apply
+00079cd2	Planet_Type	short	1	1	0	apply
+00079d86	Player_Has_Outpost	char	1	1	0	apply
+00079e32	Player_Has_Visited	char	22	22	0	apply
+00079e4d	Player_Sighted_Monster	char	2	2	0	apply
+0007a133	Star_Is_Outpost_Star	char	1	1	0	apply
+0007a523	At_Least_One_Ship_At_Location	char	0	0	0	apply
+0007c396	Is_Added_Food_World	char	4	4	0	apply
+0007c8e6	Star_Has_Planet	char	2	2	0	apply
+0007d036	Active_Save_Slot_Invalid	char	0	0	0	apply
+00081547	Get_File_Animation_Total_Frames	short	2	0	2	apply; caller reads EAX
+0008590a	Get_New_Paralax_XYs	short	3	0	0	apply
+00085b71	Get_Star_Anim_Dimension	short	1	1	0	apply
+0008beab	Generate_Climate	char	1	1	0	apply
+0008c05b	Generate_Mineral_Class	char	2	2	0	apply
+0008c527	Generate_Number_Of_Satellites	char	1	1	0	apply
+0008c567	Generate_Orbit	char	2	2	0	apply
+0008c7d1	Generate_Size	char	1	1	0	apply
+0008cd55	Get_Planet_Group	short	1	1	0	apply
+000918d5	Moveable_Box_Selected	short	56	54	1	apply; caller reads EAX
+00091999	Box_Was_Open	char	3	2	0	apply
+00091b0b	Mouse_Within_Fleet_Box	char	1	1	0	apply
+0009222a	Can_Change_Star_Name	char	4	3	0	apply
+000922c2	Do_Change_Star_Name	char	2	0	0	apply
+00093d0a	Get_Advanced_Government_Type	short	1	1	0	apply
+00094254	Leader_Can_Be_Assigned	char	3	3	0	apply
+0009466c	Officer_Exp	short	0	0	0	apply
+0009467d	Officer_Has_General_Skill	char	9	9	0	apply
+0009469e	Officer_Has_Special_Skill	char	14	14	0	apply
+00094877	One_Leader_With_Galactic_Lore	char	4	4	0	apply
+0009773f	Officer_Status_Ok	char	3	3	0	apply
+000977f9	Hero_Slot_Open	char	0	0	0	apply
+00097c2d	Leader_Available_For_Hire	char	1	1	0	apply
+00098f42	Get_Star_Leader_ETA	char	2	2	0	apply
+0009a9e2	Planet_Has_Hostile_Environment	char	1	1	0	apply
+0009a9f8	Planet_Has_Players_Colony	char	1	1	0	apply
+0009aaed	Planet_Is_Enemy_Controlled	char	1	1	0	apply
+0009abec	Planet_Is_Mineral_Scarce	char	1	1	0	apply
+0009ac0d	Planet_Is_Outpost_Planet	char	1	1	0	apply
+0009b287	Nearest_Ship_Id	short	2	2	0	apply
+0009bb95	Ship_Is_Not_Colonizing	char	2	2	0	apply
+0009bed5	Summary_Found_Colony_Ship	char	0	0	0	apply
+0009bef8	Summary_Found_Outpost_Ship	char	0	0	0	apply
+0009db21	Captured_Antares	char	1	1	0	apply
+0009db39	Captured_Orion	char	1	1	0	apply
+0009ec32	Won_Council_Vote	char	1	1	0	apply
+000a0125	Set_Vertical_Scroll_Bar_Maxima	char	3	1	0	apply
+000a44fc	Ok_To_View_System	char	4	4	0	apply
+000a4f09	Space_Monster_Here	char	0	0	0	apply
+000a9460	Draw_Damage_Indicator_Right	char	0	0	0	apply
+000a947f	Draw_Damage_Indicator_Right2	char	0	0	0	apply
+000a96c7	XY_In_Shield_Radius	char	1	1	0	apply
+000a999f	Draw_Shield_Hit_Next_Frame	char	0	0	0	apply
+000a9aad	Ship_Size_To_Shield_Size	short	20	14	5	apply; caller reads EAX
+000a9ac8	Planet_Size_To_Shield_Size	short	3	2	1	apply; caller reads EAX
+000a9f9e	Rot_To_Base_Rot	short	4	0	4	apply; caller reads EAX
+000a9fcb	Rot_To_Rot_Method	short	2	0	2	apply; caller reads EAX
+000aa281	Draw_Reflection_Field_Hit_Next_Frame	char	0	0	0	apply
+000aa55b	XY_In_Reflection_Field_Radius	char	1	1	0	apply
+000af64e	Oldest_Slot_In_Bldg_Cache	char	0	0	0	apply
+000afa36	Is_In_Queue	char	0	0	0	apply
+000b09ce	Something_Behind_Settting	char	3	3	0	apply
+000b774d	Top_Line_Y	short	2	2	0	apply
+000badcc	Get_Effective_Pop_Player	short	2	1	1	apply; caller reads EAX
+000bbd37	Get_Bldg_CR	char	5	5	0	apply
+000bc21b	Sat_Should_Be_Replaced	char	2	2	0	apply
+000bc5d8	CR_To_XY	short	14	7	6	apply; caller reads EAX
+000bc932	Colony_Has_Natives	char	1	1	0	apply
+000bc972	Sum_Colonists	short	6	5	0	apply
+000c3109	Event_Good	char	0	0	0	apply
+000c3555	Prod_To_Sort_Type	short	2	1	1	apply; caller reads EAX
+000c5512	N_Colonies_And_Outposts	short	0	0	0	apply
+000c5560	N_Colonies	short	17	6	9	apply; caller reads EAX
+000c5a84	Sint_Is_In_List	char	5	4	0	apply
+000c60e9	Player_Has_Ship_Size_Or_Larger_At_Star	char	2	2	0	apply
+000c613b	Player_Can_Mind_Control_Colony_With_Help	char	2	1	0	apply
+000c622a	Player_Can_Mind_Control_Colony	char	4	4	0	apply
+000c6ebf	Player_Has_Colony_Or_Outpost_At_Star	char	1	1	0	apply
+000c9058	Check_System_Display_Fields_Attack_Selection	short	2	0	1	apply; caller reads EAX
+000cf26e	AI_Invasion_Will_Succeed	char	2	2	0	apply
+000d3576	Player_N_Turns_From_Star_To_Star_With_Intermediate	short	7	5	0	apply
+000d892b	Star_Has_Monster	char	1	1	0	apply
+000e0c9b	Room_For_Another_Dude	char	3	3	0	apply
+000e112b	Star_Has_Asteroid_Or_Gas_Giant	char	2	2	0	apply
+000e26e0	Player_Owns_Officer	char	0	0	0	apply
+000e4cd2	May_Surrender_Empire	char	8	8	0	apply
+000e57f4	Monster_At_Star	char	1	1	0	apply
+000e7303	AI_Can_Retreat	char	1	1	0	apply
+000e841a	Some_Star_Player_Is_Busy	char	1	1	0	apply
+000e8776	Player_Owns_Transports	char	1	1	0	apply
+000eb9c8	Point_Is_In_Nebula_N	char	1	1	0	apply
+000ebcb2	Union_Find	char	1	0	0	apply
+000edae2	Phase1_Building	char	0	0	0	apply
+000edb1d	Phase2_Building	char	0	0	0	apply
+000edd73	Ship_Is_At_Colony	char	3	3	0	apply
+000eebf8	First_Msg_For_Player	short	2	1	1	apply; caller reads EAX
+000eec02	N_Msgs_For_Player	short	4	2	2	apply; caller reads EAX
+000f33ae	Get_Valid_MP_Save_Games	char	3	3	0	apply
+000fbe75	Request_Banner_Color	char	1	1	0	apply
+000fbee1	Request_Race	char	3	3	0	apply
+000fc299	Must_Broadcast_AI_Player_Data	char	1	1	0	apply
+000fd8ed	Star_Has_Special_For_Player	char	0	0	0	apply
+000fe408	Has_Diplomacy_Messages	char	1	1	0	apply
+000fe552	Antarans	char	1	1	0	apply
+000fed77	Room_For_Another	char	2	2	0	apply
+001009c3	Player_Has_Ships_Pestering_Other_Player	char	1	1	0	apply
+00100bc5	Frame_Another	char	2	0	0	apply
+00101c93	Base_Research_Agreement_Goal	short	1	1	0	apply
+00101cc5	Research_Agreement_Goal	short	3	2	1	apply; caller reads EAX
+00102428	Is_Ignoring	short	0	0	0	apply
+001026cf	Get_Their_Spy_Number	short	19	15	4	apply; caller reads EAX
+00102711	Get_My_Spy_Number	short	1	0	1	apply; caller reads EAX
+0010275f	Get_My_Agent_Number	short	1	0	0	apply
+00103caf	Get_Formatted_Paragraph_Max_Height	short	13	6	5	apply; caller reads EAX
+00103cd6	Get_Formatted_Paragraph_Max_Width	short	1	0	1	apply; caller reads EAX
+00103cfd	Get_Last_Formatted_Paragraph_Max_Height	short	0	0	0	apply
+00103d0c	Get_Last_Formatted_Paragraph_Max_Width	short	2	2	0	apply
+0010465a	Quit_Context	char	0	0	0	apply
+00104feb	Set_Item_Value	char	2	0	0	apply
+0010544b	Get_Insert_Argument_Next	char	17	16	0	apply
+00105508	Previous_Nesting_Level	char	1	0	0	apply
+00105bfb	FN_Set_Tabs	char	1	0	0	apply
+00105c63	FN_Set_X_Pos	char	0	0	0	apply
+001067f0	Get_Current_Color_Set	char	1	1	0	apply
+0010a188	Add_Fields_To_List_Page	short	5	3	0	apply
+0010c4e9	Setup_Main_Fields	short	1	0	1	apply; caller reads EAX
+0014c490	GetFirstTrack	char	0	0	0	apply
+0015e990	_GetCSAlias	short	0	0	0	apply
+0015eb44	_GetDosSelector	short	3	3	0	apply

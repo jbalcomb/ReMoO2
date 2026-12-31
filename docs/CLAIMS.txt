@@ -1,0 +1,48 @@
+MASTER OF ORION II - WHAT THE IDENTITY CHECK DOES AND DOES NOT SHOW (wording after adversarial review 1,
+2026-10-26; PROCESS_LOG steps 33, 36). Use these sentences, not stronger ones, in STATUS / RESUME / reports.
+
+C1  FULL FILE. tools/check.sh ends "FULL EXE: IDENTICAL" (exit 0) only if the official reference (length 2,612,010,
+    sha256 4e11be14...419f embedded in the check) equals its own first 0x26654 bytes (the DOS/4GW Professional
+    extender, carried) followed by WLINK's output standin_dbg.exe, every byte including the debug block. The run
+    is from scratch (work/obj, work/standin deleted) and every stage's failure stops it (tools/controls.sh).
+
+C2  NOTHING AFTER WLINK. No step after WLINK writes the executable; the comparisons only read. WLINK's inputs are
+    the objects, the 10.6 WSTUB.EXE, and link.lnk. The extender prefix is borrowed from the reference file.
+
+C3  RECOVERED MODULES. The modules listed in src/RECOVERED.txt are compiled from src/ by wcc386 (Watcom 10.6, the
+    toolchain verified by tools/toolchain_watcom106.sha256, clean environment) in this run and linked once each in
+    place of their stand-ins (the check fails otherwise). Their objects are NORMALIZED, not untouched: THEADR set
+    to the original module path (the compile happens elsewhere than D:\MOX); build_src.py rejects any other difference from the raw compiler object (kept as
+    work/obj/*.raw.obj). Names, external declarations and the surrounding layout come from the original's debug
+    info - the claim is "our C compiles to these modules' bytes", not "recovered without the original".
+    (Until 2026-12-22 a debug COMENT 'D' 1.3 C was also inserted into game objects; not needed, see OQ1.)
+
+C4  STAND-INS = A SUFFICIENT LINK MODEL, NOT A RECOVERED BUILD. For modules not yet in C, the stand-in objects
+    carry the original bytes, and the build replays original-derived structure: object order (debug module list),
+    contribution boundaries (debug address map), segment breaks, fixup sources and targets (LE fixup records),
+    the WLINK fixup order on pages 314-317, 333, 341, 364, 365 (inverted from the original page lists and replayed),
+    global-symbol order (debug globals -> PUBDEF order), engine locals / types (original debug payloads with
+    addresses made symbolic) and line numbers (original entries and record grouping). Equality shows that these
+    synthetic objects make WLINK 10.6 reproduce the file; it does not show the original objects, segment
+    decomposition, fixup emission order or build recipe were recovered. Stand-in modules prove no code recovery.
+    Stand-in segments carry their original objects' ALIGNMENT (library modules: from the 10.6 .LIB objects; game /
+    engine C modules: dword data segments) and the segment-order declarations sit in order.obj, linked before
+    `debug all` (PROCESS_LOG 51).
+
+C5  COMPILER SETTINGS = REPRODUCTION SETTINGS. Engine (WLIBS) modules: Watcom 10.0a -d2 -4r -zq -bt=dos from F:\WLIBS with
+    c:\watcom (the debug TYPES show 10.0a's records and those paths; 10.6 differs even with 10.0a headers).
+    The scripts use Watcom C/C++ 10.6 with -oaxs -3r -zq -bt=dos for game
+    modules (the recovered modules in src/RECOVERED.txt reproduce byte-identically with it) (engine code alone also matches 10.6
+    -d2 -4r / -5r - only the debug types tell the versions apart). The 10.6 libraries match all 142 library modules (10.0a / 10.5 / 11.0 do not).
+    That every module used these exact options, or that no other compiler build gives the same bytes, is not shown.
+
+KNOWN LIMITS (accepted, review 1 follow-up): the check assumes ONE sequential run (no lock against a concurrent
+build or edit in work/); WASM / WLINK inherit the shell environment apart from WATCOM (their default directive
+file BINNT/WLINK.LNK is in the hashed toolchain); a module path that flattens to an existing object name
+(A_B.C vs A/B.C) is rejected by the duplicate-link guard, not renamed.
+
+NEGATIVE CONTROLS (tools/controls.sh, a gate: 17 controls in a disposable clone, all as expected 2026-10-26): #error in a source, a declared source missing,
+an undeclared source, no sources, a code change, a data-table value, a stored value, a static's name (debug block
+only), the toolchain hash list, an invalid instruction in a linked stand-in, a missing patch input, a nonexistent
+link object, a toolchain file missing from the list, a changed work/flat file -> exit 1 at the named stage; an
+invalid instruction in an EXCLUDED stand-in -> still identical.

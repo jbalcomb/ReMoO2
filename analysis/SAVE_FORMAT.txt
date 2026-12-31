@@ -1,0 +1,67 @@
+SAVEn.GAM layout (Master of Orion II 1.31), derived by tools/savefmt.py from Save_Game (L:\MOX\FILEDEF.C);
+Load_Game reads the same items in the same order. Names = original globals; "*name" = the array the
+pointer global points to. Sizes in bytes.
+
+  offset  item                                 size x n    =   bytes
+     0x0  (local +0x72)                           4 x 1    =       4
+     0x4  0x9                                    37 x 1    =      37
+    0x29  stardate                                4 x 1    =       4
+    0x2d  game_type                               1 x 1    =       1
+    0x2e  settings                              553 x 1    =     553
+   0x257  (local +0x76)                           4 x 1    =       4
+   0x25b  NUM_COLONIES                            2 x 1    =       2
+   0x25d  *colony                               361 x 250  =   90250
+ 0x162e7  planet_count                            2 x 1    =       2
+ 0x162e9  *planet                                17 x 360  =    6120
+ 0x17ad1  NUM_STARS                               2 x 1    =       2
+ 0x17ad3  *star                                 113 x 72   =    8136
+ 0x19a9b  *leaders                               59 x 67   =    3953
+ 0x1aa0c  NUM_PLAYERS                             2 x 1    =       2
+ 0x1aa0e  *player                              3753 x 8    =   30024
+ 0x21f56  NUM_SHIPS                               2 x 1    =       2
+ 0x21f58  *ship                                 129 x 500  =   64500
+ 0x31b4c  moveable_box                           28 x 5    =     140
+ 0x31bd8  moveable_box_order                      2 x 5    =      10
+ 0x31be2  PLAYER_NUM                              2 x 1    =       2
+ 0x31be4  max_map_scale                           2 x 1    =       2
+ 0x31be6  max_zoom_count                          2 x 1    =       2
+ 0x31be8  star_bg_index                           1 x 1    =       1
+ 0x31be9  MAP_MAX_X                               2 x 1    =       2
+ 0x31beb  MAP_MAX_Y                               2 x 1    =       2
+ 0x31bed  fleet_icon_button_count                 2 x 1    =       2
+ 0x31bef  *nebula                                20 x 1    =      20
+ 0x31c03  NUM_NEBULAS                             1 x 1    =       1
+ 0x31c04  bill_savegame                          12 x 1    =      12
+ 0x31c10  n_reports                               2 x 1    =       2
+ 0x31c12  reports                               950 x 1    =     950
+ 0x31fc8  done_player_reports                     1 x 1    =       1
+ 0x31fc9  something_interesting_happened          8 x 1    =       8
+ 0x31fd1  done_colonize_check                     9 x 1    =       9
+ 0x31fda  event_data                              9 x 36   =     324
+ 0x3211e  msgs                                   18 x 100  =    1800
+ 0x32826  first_msg                               1 x 8    =       8
+ 0x3282e  max_msgs                                1 x 8    =       8
+ 0x32836  n_msgs                                  1 x 8    =       8
+ 0x3283e  displayed_msgs                          1 x 1    =       1
+ 0x3283f  displayed_gnn                           1 x 1    =       1
+ 0x32840  COUNCIL_FLAG                            2 x 1    =       2
+ 0x32842  next_council_meeting_turn               2 x 1    =       2
+ 0x32844  antaran_resource_level                  2 x 1    =       2
+ 0x32846  chance_for_antaran_invasion             2 x 1    =       2
+ 0x32848  disallow_saves_code                     2 x 1    =       2
+ 0x3284a  last_event_year                         4 x 1    =       4
+ 0x3284e  event_delay_count                       2 x 1    =       2
+ 0x32850  antarans                               66 x 1    =      66
+ 0x32892  cur_map_scale                           2 x 1    =       2
+ 0x32894  cur_map_x                               2 x 1    =       2
+ 0x32896  cur_map_y                               2 x 1    =       2
+ 0x32898  (local -0x416)                       1000 x 1    =    1000
+ 0x32c80  end (excluding computed items)
+
+NOTES on the computed / local items (read from Save_Game's code):
+  0x0      local +0x72 = the constant 0xE0 (224): format version / magic (Check_Magic_Number reads it back).
+  0x4      save_game_description[slot] (37 bytes each; slot = save number - 1, slot >= 9 -> entry 9).
+  0x257    local +0x76 = Get_Random_Seed(): the engine's random seed (Load_Game -> Set_Random_Seed).
+  0x32898  1000 zero bytes (memset buffer; 1000 - a counter that stays 0).
+  Total 208,000 bytes. Array element sizes = the record sizes of ALLOC.C: colony 361, planet 17, star 113,
+  leader 59, player 3753, ship 129; nebula 20 = 4 x 5.

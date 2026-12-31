@@ -1,0 +1,1 @@
+w13 enter w1 enter w1 t w2 @470,60 w2 @595,468 w2 t w3 esc w1 t w3 esc w1 t w3 esc w1 t w3 esc w1 t w3 esc w1 t w3

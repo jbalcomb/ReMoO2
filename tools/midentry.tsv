@@ -1,0 +1,17 @@
+address	module	routine	entered_from
+67ccf	D:\MOX\OTHERS\DESBOX.C	Print_Weapon_Modification_Message	Print_Weapon_Mod_Help_Description
+77fe9	D:\MOX\OTHERS\HACCESS.C	Ship_Stack_Owner	Owner_Of_First_Ship_In_Fleet_Box
+78cb0	D:\MOX\OTHERS\HACCESS.C	Star_Player_Color	Planet_Player_Color
+b432d	D:\MOX\OTHERS\COLBOMB.C	Add_Fields	Update_Fields
+b53b6	D:\MOX\OTHERS\COLDRAW.C	Draw_Info_Morale	Draw_Info_Wee_Morale
+b6d05	D:\MOX\OTHERS\COLGCBT.C	Add_Fields	Update_Fields
+b937b	D:\MOX\OTHERS\COLLAND.C	Add_Fields	Update_Fields
+bd1f1	D:\MOX\OTHERS\COLONY.C	Draw_Colony_Info_Military_For	Add_Military_Field_For
+d10ee	D:\MOX\OTHERS\AIBUILD.C	Assign_Empire_Building	Refit_Cost
+ef7fd	D:\MOX\OTHERS\MSG.C	Add_War_Msg	Add_Alliance_Msg Add_Nonaggression_Msg Add_Peace_Ended_Msg Add_Peace_Msg
+f70eb	D:\MOX\OTHERS\NETMOX.C	Make_Difference_Buffer	fwrite_modem_file
+102f10	D:\MOX\BILL.C	Squeeze_Print	Squeeze_Centered_Print Squeeze_Print_Full Squeeze_Print_Right
+10f85d	D:\MOX\TECH.C	New_Get_Tech_Cost	Get_Tech_Cost
+1288db	fread	fread	_Alphabet
+1449cc	fonts\fontdraw.asm	Print_Character_ASM	_Alphabet
+15c941	rfile.ASM	_radseekbegin	_radseekcur _radseekend

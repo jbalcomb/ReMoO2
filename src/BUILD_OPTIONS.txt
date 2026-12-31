@@ -1,0 +1,16 @@
+# Per-module extra compiler options (module<TAB>options), each from evidence in that module's debug info.
+# ERIC: -oe (inline expansion) - its flics contain the static Do_Cinematic_Popup_Cleanup inline (t67 notes, t68).
+D:\MOX\OTHERS\ERIC.C	-oe
+D:\MOX\OTHERS\NEWGAME.C	-oe=16
+D:\MOX\OTHERS\COLBOMB.C	-oe
+D:\MOX\OTHERS\NETSTART.C	-oaxse
+D:\MOX\OTHERS\REPORT.C	-oaxse
+D:\MOX\OTHERS\AIDUDES.C	-oaxs -oe
+D:\MOX\OTHERS\ADVCIV.C	-oaxse
+D:\MOX\OTHERS\COLONIZE.C	-oaxs -oe=20
+D:\MOX\OTHERS\SHIPSTAK.C	-oe=17
+D:\MOX\OTHERS\INVASION.C	-oe=16
+D:\MOX\OTHERS\MAINSCR2.C	-oe=20
+D:\MOX\OTHERS\ANTARANS.C	-oaxse
+D:\MOX\OTHERS\FLT1.C	-oe=17
+D:\MOX\OTHERS\GEO.C	-oe=18

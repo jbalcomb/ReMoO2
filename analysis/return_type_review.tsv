@@ -1,0 +1,46 @@
+# Functions whose body returns a byte (AL) / short (AX) but some caller reads all of EAX (tools/infer_returns.py, 2026-10-26).
+# Full-register copies (mov edx,eax then DX used) are normal; 32-bit arithmetic on the result suggests a call made
+# without a prototype (int assumed) - candidates for the bug review, NOT confirmed bugs.
+address	name	type	call_sites	agree	conflict	verdict
+00023b64	Colony_Research_Points	short	4	3	1	apply; caller reads EAX
+0002b9e3	Get_Effective_Weapon_Damage	short	2	0	2	apply; caller reads EAX
+00036b64	Total_Internal_Space	short	5	4	1	apply; caller reads EAX
+0003a142	Does_Combat_Planet_Have_Defenses	short	14	13	1	apply; caller reads EAX
+0003f5f1	Get_Facing	short	10	2	5	apply; caller reads EAX
+00050fdf	Find_Worst_Modifier	short	4	3	1	apply; caller reads EAX
+00057651	Strat_Missile_Weapon_Count	short	1	0	1	apply; caller reads EAX
+0005765d	Strat_Special_Weapon_Count	short	1	0	1	apply; caller reads EAX
+0005f871	Get_Best_Ship_Shield_Value	short	7	2	5	apply; caller reads EAX
+0006efeb	Weapon_Type	short	13	8	4	apply; caller reads EAX
+00077d69	Design_Weapon	short	1	0	1	apply; caller reads EAX
+00077dfa	Design_Weapon_Specials	short	1	0	1	apply; caller reads EAX
+00077fe9	Ship_Stack_Owner	short	29	17	9	apply; caller reads EAX
+00077ff5	Ship_Owner	short	49	33	12	apply; caller reads EAX
+00078013	Fleet_Movement_Ship_Id	short	9	6	2	apply; caller reads EAX
+0007836a	Node_Ptr_From_Ship_Stack	short	15	14	1	apply; caller reads EAX
+000784f0	Relocation	short	3	2	1	apply; caller reads EAX
+00078889	Ship_Icon_Ship_Id	short	3	1	2	apply; caller reads EAX
+000788ae	Ship_Icon_Star_Id	short	2	0	1	apply; caller reads EAX
+00078b93	Ship_Stack_Star_Id	short	5	1	3	apply; caller reads EAX
+00078bb2	Ship_Stack_X	short	3	0	3	apply; caller reads EAX
+00078bcf	Ship_Stack_Y	short	3	1	2	apply; caller reads EAX
+00078cdb	System_Planet_Scanned_To_Planet_Id	short	3	2	1	apply; caller reads EAX
+00081547	Get_File_Animation_Total_Frames	short	2	0	2	apply; caller reads EAX
+000918d5	Moveable_Box_Selected	short	56	54	1	apply; caller reads EAX
+000a9aad	Ship_Size_To_Shield_Size	short	20	14	5	apply; caller reads EAX
+000a9ac8	Planet_Size_To_Shield_Size	short	3	2	1	apply; caller reads EAX
+000a9f9e	Rot_To_Base_Rot	short	4	0	4	apply; caller reads EAX
+000a9fcb	Rot_To_Rot_Method	short	2	0	2	apply; caller reads EAX
+000badcc	Get_Effective_Pop_Player	short	2	1	1	apply; caller reads EAX
+000bc5d8	CR_To_XY	short	14	7	6	apply; caller reads EAX
+000c3555	Prod_To_Sort_Type	short	2	1	1	apply; caller reads EAX
+000c5560	N_Colonies	short	17	6	9	apply; caller reads EAX
+000c9058	Check_System_Display_Fields_Attack_Selection	short	2	0	1	apply; caller reads EAX
+000eebf8	First_Msg_For_Player	short	2	1	1	apply; caller reads EAX
+000eec02	N_Msgs_For_Player	short	4	2	2	apply; caller reads EAX
+00101cc5	Research_Agreement_Goal	short	3	2	1	apply; caller reads EAX
+001026cf	Get_Their_Spy_Number	short	19	15	4	apply; caller reads EAX
+00102711	Get_My_Spy_Number	short	1	0	1	apply; caller reads EAX
+00103caf	Get_Formatted_Paragraph_Max_Height	short	13	6	5	apply; caller reads EAX
+00103cd6	Get_Formatted_Paragraph_Max_Width	short	1	0	1	apply; caller reads EAX
+0010c4e9	Setup_Main_Fields	short	1	0	1	apply; caller reads EAX

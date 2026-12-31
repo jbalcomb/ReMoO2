@@ -1,0 +1,20 @@
+MASTER OF ORION II - PROVENANCE (outside sources seen, when, what for). Independence claim: no MoO2 game logic
+from any other project; all names from ORION2.EXE's own debug info.
+
+USED
+  2026-10-26  archive.org MOO2V131 (MicroProse official 1.31 patch) - the target ORION2.EXE.
+  2026-10-26  WinWorld Watcom C/C++ 10.0a / 10.5 / 10.6 / 11.0 images - compiler, libraries, WLINK, WASM, WSTUB.
+  2026-10-28  same 10.0a image: the DOS-hosted WATCOM\BINB\WCC386.EXE + WATCOM\BIN\W32RUN.EXE, DOS4GW.EXE (OQ8),
+              run in DOSBox-X (the build already used for Master of Magic, masterofmagic/toolchain).
+  2026-10-26  Open Watcom v2 (github): bld/watcom/h/wdbginfo.h, bld/wv/doc/dbg.gml, bld/exedump/c/dumpwv.c (debug
+              format), bld/wl/c/reloc.c + loados2.c (WLINK fixup block order) - tool formats only (ref/).
+  2026-10-26  Open Watcom v2 bld/cc/c/csym.c, cgen.c, cdinit.c, cscan.c, bld/cc/h/cvars.h, ctypes.h (ref/owc) -
+              how the C compiler orders global data (tool behaviour only).
+  2026-10-26  Tronix286/AIL2 README (AIL 2.14 + AIL/32 1.05 freeware) - to rule AIL/32 out for MoO2.
+  2026-10-26  Forum mentions (CivFanatics, Spherium) that the DOS EXE kept its symbol table - context only.
+
+SEEN, NOT USED
+  2026-10-26  2point21/lba2-classic LIB386/ail README (MSS 3.6 not included).
+  2026-10-26  Research agent report on MSS 3.x: leaked MSS 6.5c SDK, Albion AIL.LIB, Theme Hospital decomp MSS,
+              AIL 3.03C READ.ME (ref/ail303c_readme.txt) - none used.
+  2026-10-26  Names only (search results): reorion2, orion2re, moo2x - source NOT opened.

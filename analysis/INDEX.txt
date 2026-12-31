@@ -1,0 +1,6 @@
+analysis/ - generated tables kept in git. One line per file: what, how sure, current.
+link_order.txt            module order + code / data ranges from the debug address map - CHECKED, current.
+return_type_review.tsv    42 byte/short-returning functions with callers reading all of EAX - review items, not bugs.
+SAVE_FORMAT.txt        SAVEn.GAM layout (208,000 bytes, 52 items) from Save_Game (tools/savefmt.py).
+fields/<struct>.tsv    struct-field census: offset, widths, reads, writes, functions (tools/fieldscan.py).
+fields/params.tsv      function parameters typed as record pointers from their call sites.
